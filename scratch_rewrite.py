@@ -1,5 +1,4 @@
 import subprocess
-import os
 
 def run(cmd):
     res = subprocess.run(cmd, shell=True, text=True, capture_output=True)
